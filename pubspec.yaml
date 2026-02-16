@@ -1,0 +1,51 @@
+name: upchaar
+description: A queue management and telemedicine system for Indian government hospitals.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.14.0
+  firebase_database: ^10.4.0
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # Navigation & UI
+  go_router: ^12.1.0
+  google_fonts: ^6.1.0
+  intl: ^0.20.0
+  url_launcher: ^6.2.2
+  
+  # Utilities
+  json_annotation: ^4.8.1
+  freezed_annotation: ^2.4.1
+  uuid: ^4.2.2
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.3.9
+  json_serializable: ^6.7.1
+  freezed: ^2.4.6
+
+flutter:
+  uses-material-design: true
+  
+  # Assets will be added here
+  # assets:
+  #   - assets/images/

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "943211050623",
+    "project_id": "upchaar-project",
+    "storage_bucket": "upchaar-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943211050623:android:2f8632e4d7094a2d96b14a",
+        "android_client_info": {
+          "package_name": "com.example.upchaar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDK3OKmpiEugZnpcE28VOfk_nhM3lSpaRg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
